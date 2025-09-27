@@ -1,0 +1,101 @@
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #74b9ff, #a29bfe);
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-height: 100vh;
+}
+
+h1 {
+  margin: 20px;
+  color: #fff;
+  text-shadow: 1px 1px 3px rgba(0,0,0,0.3);
+}
+
+#info {
+  display: flex;
+  gap: 25px;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+  justify-content: center;
+  background: rgba(255,255,255,0.2);
+  padding: 10px 20px;
+  border-radius: 12px;
+  color: #fff;
+  font-weight: bold;
+}
+
+.board {
+  display: flex;
+  flex-direction: row;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+/* Cada linha de cartas */
+.row {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+}
+
+/* Estilo das cartas */
+.card {
+  width: 90px;
+  height: 120px;
+  background: #3498db;
+  color: white;
+  font-size: 28px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+  transition: transform 0.3s;
+}
+
+.card:hover {
+  transform: scale(1.05);
+}
+
+.hidden {
+  background: #2980b9;
+  color: transparent;
+  cursor: pointer;
+}
+
+#players {
+  margin-top: 20px;
+  padding: 10px 20px;
+  border-radius: 12px;
+  background: rgba(255,255,255,0.2);
+  color: #fff;
+  font-weight: bold;
+}
+
+.player {
+  margin: 5px 0;
+}
+
+/* Responsivo para telas m{enores */
+@media (max-width: 700px) {
+    .card {
+    width: 70px;
+    height: 90px;
+    font-size: 20px;
+  }
+}
+/* Tabuleiro com cartas em linha horizontal */
+    #tabuleiro {
+      display: flex;
+      flex-direction: row;    /* Cartas lado a lado */
+      flex-wrap: nowrap;      /* Não quebra linha */
+      gap: 10px;              /* Espaço entre as cartas */
+      overflow-x: auto;       /* Rolagem horizontal se necessário */
+      padding: 10px;
+      border: 2px solid #ccc;
+    }
